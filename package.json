@@ -1,0 +1,29 @@
+{
+  "name": "email-whatsapp-notifier",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Authenticated HTTP API to send WhatsApp, email, or both. Message content is always supplied by the caller — this app stores no templates.",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "generate-token": "node src/scripts/generate-token.js",
+    "test": "node --test --test-reporter spec test/*.js",
+    "test:coverage": "c8 --check-coverage --lines 80 --functions 80 --branches 70 --statements 80 --exclude src/index.js --exclude src/scripts --exclude src/baileysClient.js --exclude src/config.js --exclude test node --test test/*.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc14",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "pino": "^10.3.1",
+    "qrcode": "^1.5.4",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "devDependencies": {
+    "c8": "^10.1.3"
+  }
+}
