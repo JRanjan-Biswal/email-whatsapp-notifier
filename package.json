@@ -14,7 +14,7 @@
     "test:coverage": "c8 --check-coverage --lines 80 --functions 80 --branches 70 --statements 80 --exclude src/index.js --exclude src/scripts --exclude src/baileysClient.js --exclude src/config.js --exclude test node --test test/*.js"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "^7.0.0-rc14",
+    "@whiskeysockets/baileys": "^7.3.0",
     "dotenv": "^16.4.7",
     "express": "^4.21.2",
     "express-rate-limit": "^7.5.0",
